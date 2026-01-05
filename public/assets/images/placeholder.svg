@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#252525"/>
+  <!-- Eyes -->
+  <rect x="60" y="70" width="15" height="15" fill="#E8EBC6"/>
+  <rect x="125" y="70" width="15" height="15" fill="#E8EBC6"/>
+  <!-- Mouth -->
+  <rect x="70" y="110" width="60" height="10" fill="#E8EBC6"/>
+  <!-- Face outline -->
+  <rect x="45" y="50" width="10" height="100" fill="#E8EBC6"/>
+  <rect x="145" y="50" width="10" height="100" fill="#E8EBC6"/>
+  <rect x="45" y="50" width="110" height="10" fill="#E8EBC6"/>
+  <rect x="45" y="140" width="110" height="10" fill="#E8EBC6"/>
+</svg>
